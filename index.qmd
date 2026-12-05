@@ -1,94 +1,45 @@
 ---
 title: "ClimateKG"
-subtitle: "A knowledge graph for the IPCC Sixth Assessment Report (AR6)"
-author: "Simon Worthington, #semanticClimate and TIB – Leibniz Information Centre for Science and Technology; and Laura Oldenbourg, Peter Murray-Rust, and team #semanticClimate" 
-date: 2026-11-13
+subtitle: "A knowledge graph of the IPCC Sixth Assessment Report (AR6)"
+author: "Simon Worthington, TIB – Leibniz Information Centre for Science and Technology; Laura Oldenbourg; and team #semanticClimate" 
+date: 2026-12-07
 footer: "CC-BY-SA 4.0 License"
 ---
 
 ## About ClimateKG {.smaller}
 
-- Climate Knowledge Graph (ClimateKG) is a yearlong (2025-26) R&D project to create a knowledge&nbsp;graph of the *IPCC Sixth Assement Report (AR6)*.   
-- The ClimateKG knowledge graph is built using Wikibase and MediaWiki. 
-- The goal is to be a resource for: 
-  - data science use, for 
-  - citizen science activities, 
-  - to distribute climate science literature metadata, and 
-  - for document distribution.
+::: {style="text-align: center;"}
+[<img src="images/wikibase-logo.svg" title="Wikibase" alt="Wikibase logo" style="max-width: 200px; width: 100%;"/>](https://wikiba.se/)
+:::
 
-The project has been funded by **TIB Innovation Fund** and is made in cooperation with #semanticClimate community (India, UK, Germany, and more).     
+- Climate Knowledge Graph (ClimateKG) is a yearlong (2025-26) R&D project to create a knowledge&nbsp;graph of the *IPCC Sixth Assement Report (AR6)
+- Target audiences: Policy makers, citizen scientists, & scientists 
+- Services: Document distribution, to extend catalogue metadata, & for data enrichment.
+
+The project has been funded by **TIB Innovation Fund** and is made in cooperation with the #semanticClimate community (India, Argentina,UK, Germany, and more).     
 
 ---
 
 ## What are the IPCC Reports? {.smaller}
 ::: {style="text-align: center;"}
-<img src="images/reports.jpg" title="IPCC Reports" alt="IPCC Reports" style="max-width: 600px; width: 100%;"/> 
+<img src="images/reports.jpg" title="IPCC Reports" alt="IPCC Reports" style="max-width: 1000px; width: 100%;"/> 
 ::: 
 
-> It is a survival guide for humanity. As it shows, the 1.5-degree limit is achievable. <br/> - [UN Secretary-General António Guterres](https://media.un.org/avlibrary/en/asset/d302/d3022200#:~:text=In%20a%20video%20message%20to,1.5%2Ddegree%20limit%20is%20achievable) (2023)
+> It is a survival guide for humanity…<br/> - [UN Secretary-General António Guterres](https://media.un.org/avlibrary/en/asset/d302/d3022200#:~:text=In%20a%20video%20message%20to,1.5%2Ddegree%20limit%20is%20achievable) (2023)
 
+::: {.notes}
 - A multilateral panel of 195 nations that reviews the global scientific literature to map out climate scenarios for the next 100 years combining science, policy, and politics.
 - AR6 (Approx. 5-8 year cycle since 1988): 932 authors; 7 Reports; >8 million words; 10,009 pages; 48,400 citations; 66,834 data sets; 2,136 images; 1,910 Acronyms; 920 Glossary items; 5 languages+ (partial). ([10.5281/zenodo.17521936](https://doi.org/10.5281/zenodo.17521936)) 
-
-## ClimateKG Project Deliverables{.smaller}
-
-::: {style="text-align: center;"}
-Scrape the AR6 web corpus and web databases into a knowledge graph with a reusable open-source pipeline made by ClimateKG (no AI): 
 :::
 
-::: {style="display: grid; grid-template-columns: 1fr 1fr 1fr; grid-template-rows: auto auto; gap: 20px; margin-top: 20px;"}
-::: {style="grid-column: 1; grid-row: 1; text-align: center;"}
-<!-- Cell 1,1 - Add content here --> [Full text](https://climatekg.tibwiki.io/wiki/IPCC:AR6) & [publishing](https://vivliostyle.vercel.app/#src=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/chapter.json&style=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/css-neutral/styles.css) 
-<img src="images/paged-media.png" title="Paged Media" alt="Paged Medias" style="max-width: 150px; width: 100%;"/> 
-:::
-
-::: {style="grid-column: 2; grid-row: 1; text-align: center;"}
-<!-- Cell 1,2 - Add content here -->[Metadata](https://climatekg.tibwiki.io/wiki/Item:Q106)
-
-<img src="images/metadata.jpg" title="Metadata" alt="Metadata" style="max-width: 150px; width: 100%;"/> 
-:::
-
-::: {style="grid-column: 3; grid-row: 1; text-align: center;"}
-<!-- Cell 1,3 - Add content here -->[API](https://climatekg.tibwiki.io/api.php) / [SPARQL Endpoint](https://climatekg.tibwiki.io/query/#%23defaultView%3AGraph%0ASELECT%20%3Fchapter%20%3FchapterLabel%20%3Frelated%20%3FrelatedLabel%0AWHERE%20%7B%0A%20%20%3Fchapter%20%3Chttps%3A%2F%2Fclimatekg.tibwiki.io.org%2Fprop%2Fdirect%2FP3%3E%20%3Chttps%3A%2F%2Fclimatekg.tibwiki.io%2Fentity%2FQ110%3E%20.%0A%20%20%3Fchapter%20%3Chttps%3A%2F%2Fclimatekg.tibwiki.io.org%2Fprop%2Fdirect%2FP12%3E%20%3Frelated%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22.%20%7D%0A%7D)
-
-<img src="images/sparql.jpg" title="SPARQL Endpoint" alt="SPARQL Endpoint" style="max-width: 150px; width: 100%;"/> 
-
-:::
-
-::: {style="grid-column: 1; grid-row: 2; text-align: center;"}
-<!-- Cell 2,1 - Add content here -->Wikibase supports MCP & LLM integration  
-
-<img src="images/chat.png" title="CP & LLMs integration" alt="CP & LLMs integration" style="max-width: 70px; width: 100%;"/> 
-
-:::
-
-::: {style="grid-column: 2; grid-row: 2; text-align: center;"}
-<!-- Cell 2,2 - Add content here -->Designed for schemas / Ontology mapping
-
-<img src="images/schema.png" title="Schemas / Ontologies" alt="Schemas / Ontologies" style="max-width: 120px; width: 100%;"/> 
-
-:::
-
-::: {style="grid-column: 3; grid-row: 2; text-align: center;"}
-<!-- Cell 2,3 - Add content here -->Data workbench: [JupyterLab / Quarto](https://tibhannover.github.io/ClimateKG-Data-Bench/)
-
-<img src="images/quarto.jpg" title="Data workbench" alt="Data workbench" style="max-width: 140px; width: 100%;"/> 
-
-:::
-:::  
-
----
-
-## Problem: Public Trust in Climate Science Requires It's at Their Fingertips! {.smaller style="font-size: 0.7em;"}
+## Problem: Digital accessibility of the IPCC project?  {.smaller}
 
 ::::: columns
 ::: {.column width="50%"}
 - **Headline issues:**
   - Search and SEO limited
   - Not easy to reuse
-  - Formats of Web CMS HTML and PDF not suitable for data science
   - Referenced materials not interlinked — only manual tracking possible
-  - Parts not easily available — Methodology, Supplementary material, etc
 
 :::
 
@@ -97,8 +48,6 @@ Scrape the AR6 web corpus and web databases into a knowledge graph with a reusab
   - Links only to top levels: Reports, Glossary or Author websites, etc.
   - Glossary terms have no links to reports
   - Author lists have no link to chapters
-  - Figures listed on web pages with no DOIs
-  - Citations on websites and not research repositories
 
 :::
 :::::
@@ -109,12 +58,46 @@ Example IPCC sites: [Reports](https://www.ipcc.ch/assessment-report/ar6/); [Auth
 
 ---
 
-## Solution: Apply the *<u>vision</u>* of the Semantic Web 
+## Solution: Apply the *<u>vision</u>* of the Semantic Web  {.smaller}
 
 > <span style="color: red; font-size: 1.5em;">🕸️</span> Link all of the parts and make machine readable <br/>— AKA a Knowledge Graph 
 
 - **Linked Data**: Interlinked data with unique identifiers and standard formats
 - **FAIR Data**: Findable, Accessible, Interoperable, and Reusable
+
+## ClimateKG Demo{.smaller}
+
+::: {style="text-align: center;"}
+Scrape the AR6 web corpus and web databases into a knowledge graph with a reusable open-source pipeline ([CKG Scrape](https://github.com/TIBHannover/CKG-Scrape)) made by ClimateKG: 
+:::
+
+::: {style="display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 20px; margin-top: 20px;"}
+::: {style="grid-column: 1; grid-row: 1; text-align: center;"}
+<!-- Cell 1,1 - Add content here --> [Full text and images](https://climatekg.tibwiki.io/wiki/IPCC:AR6)
+
+<img src="images/IPCC-AR6-WGI-ClimateKG-12-05-2026_05_23_PM.jpg" title="Paged Media" alt="Paged Medias" style="max-width: 100px; width: 70%;"/> 
+:::
+
+::: {style="grid-column: 2; grid-row: 1; text-align: center;"}
+<!-- Cell 1,2 - Add content here -->[Metadata](https://climatekg.tibwiki.io/wiki/Item:Q106)
+
+<img src="images/metadata.jpg" title="Metadata" alt="Metadata" style="max-width: 150px; width: 100%;"/> 
+:::
+
+::: {style="grid-column: 1; grid-row: 2; text-align: center;"}
+<!-- Cell 2,1 - Add content here -->[SPARQL Endpoint](https://climatekg.tibwiki.io/r/L)
+
+<img src="images/sparql.jpg" title="SPARQL Endpoint" alt="SPARQL Endpoint" style="max-width: 150px; width: 100%;"/> 
+
+:::
+
+::: {style="grid-column: 2; grid-row: 2; text-align: center;"}
+<!-- Cell 2,2 - Add content here -->[ClimateKG Databench](https://tibhannover.github.io/ClimateKG-Data-Bench/)
+
+<img src="images/quarto.jpg" title="Data workbench" alt="Data workbench" style="max-width: 140px; width: 100%;"/> 
+
+:::
+::: 
 
 ---
 
@@ -127,21 +110,39 @@ Example IPCC sites: [Reports](https://www.ipcc.ch/assessment-report/ar6/); [Auth
 
 ---
 
-## Scoping Data Sources & Data Modeling  {.smaller}
+## Data Sources: ClimateKG ER Model {.smaller}
 
-- In-scope and out-of-scope: Only the **main text** (excluding front matter and back matter) for AR6 has currently been imported, **citations** and **data sets** have not been linked.
-- Data modelling:
-  - Simple (KISS) approaches of [Protein Data Bank](https://www.rcsb.org/) (1970s) and [GeneBank](https://www.ncbi.nlm.nih.gov/genbank/) (1990s) have been used to encourage community uptake.
-  - Method: Bottom up / Top down / and map to schemas
-  - Lit review of Wikibase KGs consulted - [Zotero collection](https://www.zotero.org/groups/2437020/semanticclimate/collections/IXBQXNLH/tags/kg%20litreview%20must%20read/collection) 
+::: {style="text-align: center;"}
+
+```{mermaid}
+%%| fig-align: center
+erDiagram
+    direction LR
+    WORK ||--|{ REPORT_SERIES : contains
+    REPORT_SERIES ||--|{ REPORT : contains
+    REPORT ||--|{ TEXT_DIVISION : contains
+    REPORT ||--|{ GLOSSARY_TERM : has
+    REPORT ||--|{ ACRONYM : has
+    TEXT_DIVISION ||--|{ CHAPTER : contains
+    CHAPTER }|--|{ AUTHOR : by
+```
+
+:::
 
 ::: aside
-Wikibase KG literature: Disability Wiki; EU Knowledge Graph; Enslaved.Org; Enslave Modular Ontology Modeling (MOMo); RaiseWikibase; Linking Historical Corpus Data and Annotations Using Wikibase (1737 Basque manuscript).    
+Lit review of Wikibase KGs consulted - [Zotero collection](https://www.zotero.org/groups/2437020/semanticclimate/collections/IXBQXNLH/tags/kg%20litreview%20must%20read/collection)     
 :::  
+
+::: {.notes}
+- Simple (KISS) approaches of [Protein Data Bank](https://www.rcsb.org/) (1970s) and [GeneBank](https://www.ncbi.nlm.nih.gov/genbank/) (1990s) have been used to encourage community uptake.
+- Method: Bottom up / Top down / and map to schemas
+
+Wikibase KG literature: Disability Wiki; EU Knowledge Graph; Enslaved.Org; Enslave Modular Ontology Modeling (MOMo); RaiseWikibase; Linking Historical Corpus Data and Annotations Using Wikibase (1737 Basque manuscript). 
+:::
 
 ---
 
-## Data Retrieval 📥: Burgers to Cows {.smaller}
+## Data Retrieval: 🍔 Burgers 2 Cows 🐄  {.smaller}
 
 <img src="images/scrape-system-drawio.png" title="workflow" alt="workflow" width="70%"/>
 
@@ -160,8 +161,47 @@ Wikibase KG literature: Disability Wiki; EU Knowledge Graph; Enslaved.Org; Ensl
 
 ---
 
-## Import Scrape Data — Innovation That Allows for Corpus Text and Data Import {.smaller}
+## Web Scrape — Data Portability {.smaller}
 
+```{dot}
+//| fig-align: center
+digraph G {
+  layout=neato;
+  splines=true;
+  bgcolor=transparent;
+  size="9,4.6";
+  node [fontname="Helvetica", fontsize=14, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#3b7ddd", penwidth=2, fixedsize=true, width=1.3, height=0.7];
+  edge [color="#3b7ddd", penwidth=2, arrowsize=0.9];
+
+  // the big circle (drawn first so it sits behind everything)
+  ring [label="", shape=circle, style="dashed,filled", fillcolor="#eef6ff", width=4.9, height=4.9, pos="0,0!"];
+
+  // centre of the circle
+  core [label="XML > DTD", shape=circle, fillcolor="#fff3cd", color="#e0a800", width=1.3, height=1.3, pos="0,0!"];
+
+  // clockwise around the circle
+  A [label="Wikitext\n+ CSV",                    pos="-1.0,1.7!"];
+  B [label="XML",                              pos="1.0,1.7!"];
+  C [label="DTD",                              pos="1.9,-0.6!"];
+  D [label="Python\n(WikibaseIntegrator)",     pos="0,-1.9!", width=2.0];
+  E [label="Wikibase /\nMediaWiki",            pos="-1.9,-0.6!"];
+
+  // in and out
+  IN  [label="In: e.g., \nWeb scrape (HTML)", fillcolor="#d4edda", color="#28a745", pos="-4.6,1.7!", width=1.9];
+  OUT [label="Out: e.g., \nXSLT",             fillcolor="#f8d7da", color="#dc3545", pos="-4.6,-1.7!", width=1.9];
+
+  IN -> A;
+  A -> B -> C -> D -> E;
+  E -> A [style=dashed];
+  E -> OUT;
+}
+```
+
+::: aside
+Data output as HTML using XSLT from XML: [Corpus](https://tibhannover.github.io/ClimateKG-Data-Bench/data/corpus-ar6.html) | [Bibliography](https://tibhannover.github.io/ClimateKG-Data-Bench/data/bibliographic-ar6.html) | [Authors](https://tibhannover.github.io/ClimateKG-Data-Bench/data/authors-ar6.html) | [Glossary](https://tibhannover.github.io/ClimateKG-Data-Bench/data/glossary-ar6.html) | [Acronyms](https://tibhannover.github.io/ClimateKG-Data-Bench/data/acronyms-ar6.html) | [ClimateKG Data XML how-to](https://tibhannover.github.io/ClimateKG-Data-Bench/xml-html-documentation.html)  
+::: 
+
+::: {.notes}
 The main innovation of the project — being able to semi-automatically web-scrape a corpus, import text and images, and make a Linked Open Data corpus backbone as an import to Wikibase and MediaWiki
 
 Wikitext + CSV > XML > DTD > Python (WikibaseIntegrator) > Wikibase / MediaWiki
@@ -171,27 +211,8 @@ Wikitext + CSV > XML > DTD > Python (WikibaseIntegrator) > Wikibase / MediaWiki
 Code: Mercurial Clone `hg clone https://hg.kewl.org/pub/ckg_s2mw` (anti-bot credentials: anonymous/anonymous)
 
 Thank you to Darron M. Broad of Runstop for the software development work.
-
----
-
-## Import Supporting Data  {.smaller}
-
-::::: columns
-::: {.column width="30%"}
-<img src="images/import-supporting-data-drawio.png" title="workflow" alt="workflow" width="70%"/>
 :::
 
-::: {.column width="70%"}
-<img src="images/xml2.png" title="xml" alt="xml" width="60%"/>
-
-:::
-::::: 
-
-::: aside
-Data output as HTML using XSLT from XML: [Corpus](https://tibhannover.github.io/ClimateKG-Data-Bench/data/corpus-ar6.html) | [Bibliography](https://tibhannover.github.io/ClimateKG-Data-Bench/data/bibliographic-ar6.html) | [Authors](https://tibhannover.github.io/ClimateKG-Data-Bench/data/authors-ar6.html) | [Glossary](https://tibhannover.github.io/ClimateKG-Data-Bench/data/glossary-ar6.html) | [Acronyms](https://tibhannover.github.io/ClimateKG-Data-Bench/data/acronyms-ar6.html) | [ClimateKG Data XML how-to](https://tibhannover.github.io/ClimateKG-Data-Bench/xml-html-documentation.html)  
-:::  
-
----
 
 ## Browsing the Corpus in MediaWiki 🔎 {.smaller}
 
@@ -203,9 +224,9 @@ Data output as HTML using XSLT from XML: [Corpus](https://tibhannover.github.io/
 
 ---
 
-## DevOps Web Hosting {.smaller}
+## DevOps & AI LLM Configs on Wikibase {.smaller}
 
-A 4 stage MediaWiki/Wikibase containerised workflow
+A 4 stage MediaWiki/Wikibase containerised workflow 
 
 ```
 ┌──────────────┐                    ┌──────────────┐
@@ -231,7 +252,29 @@ A 4 stage MediaWiki/Wikibase containerised workflow
 ```
 ---
 
-## Data Analysis & Visualisation {.smaller}
+## Service: Document distribution 📖 {.smaller}
+
+<img src="images/paged-media.png" title="paged media" alt="paged media" style="height: 300px; width: auto;"/>
+
+Using **CSS Paged Media** to typeset content into **multi-format** outputs - [Example chapter](https://vivliostyle.vercel.app/#src=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/chapter.json&style=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/css-neutral/styles.css)
+
+--- 
+
+## Service: Extend Catalogue Metadata {.smaller} 
+
+::::: columns
+::: {.column width="50%"}
+<img src="images/CLIMATE-CHANGE-2023-Synthesis-Report-Summary-for-Policymakers-12-05-2026_09_16_PM.jpg" title="TIB catalogue record" alt="TIB catalogue record for the AR6 Synthesis Report Summary for Policymakers" style="width: 100%;"/>
+:::
+
+::: {.column width="50%"}
+<img src="images/AR6-Synthesis-Report-Climate-Change-2023-Summary-for-Policymakers-Wikidata-12-05-2026_09_18_PM.jpg" title="Wikidata item" alt="Wikidata item for the AR6 Synthesis Report: Climate Change 2023 - Summary for Policymakers" style="width: 100%;"/>
+:::
+:::::
+
+---
+
+## Service: Data Enrichment {.smaller}
 
 ::::: columns
 ::: {.column width="50%"}
@@ -257,27 +300,18 @@ Generated direct from Wikibase KG using Python, Notebooks, and Quarto: [tibhanno
 
 ---
 
-## CSS Paged Media as Output 📖 {.smaller}
+## CS Slide one {.smaller}
 
-<img src="images/paged-media.png" title="paged media" alt="paged media" style="height: 300px; width: auto;"/>
 
-Using **CSS Paged Media** to typeset  content into **multi-format** outputs - [Example chapter](https://vivliostyle.vercel.app/#src=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/chapter.json&style=https://github.com/TIBHannover/climate-knowledge-graph/blob/main/design_pattern/sample-chapter/css-neutral/styles.css)
+## CS Slide two {.smaller}
 
---- 
 
-## ClimateKG Next Steps 🚀 {.smaller}
+## ClimateKG Next Steps ⏭️ {.smaller}
 
-### Planned use: 
+- Launch! 🚀
+- A community resource for data science: ClimateKG Databench — to use and enrich the knowledge graph
+- Citizen science activity: **_#ChapterChampions_** — Chapter annotation, enrichment, and feed the commons
+- Distribute metadata to commons (Wikidata) 
+- Add: Front/Back matter, citations, datasets, and figures
 
-- A community resource for data science — to use and contribute
-- Citizen science activities — Chapter annotation and enrichment _#ChapterChampions_
-- Distribute metadata to commons (Wikidata)  
-
-### Goals:
-
-- Develop corpus KG service in general 
-- Work with IPCC and climate community
-- Become a KG repository for *all* climate literature
-
-*Thank you! — Nov '26* 
-
+*Thank you! — Dec '26* 
