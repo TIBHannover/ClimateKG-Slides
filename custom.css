@@ -46,3 +46,11 @@
 .reveal .slide-logo {
   max-height: 3.5rem !important;
 }
+
+/* Uniform height for images placed in a row */
+.reveal img.row-img {
+  height: 350px;
+  width: 100%;
+  object-fit: contain;
+  max-height: none;
+}

@@ -85,7 +85,7 @@ Scrape the AR6 web corpus and web databases into a knowledge graph with a reusab
 :::
 
 ::: {style="grid-column: 1; grid-row: 2; text-align: center;"}
-<!-- Cell 2,1 - Add content here -->[SPARQL Endpoint](https://climatekg.tibwiki.io/r/L)
+<!-- Cell 2,1 - Add content here -->[SPARQL Endpoint](https://climatekg.tibwiki.io/query/)
 
 <img src="images/sparql.jpg" title="SPARQL Endpoint" alt="SPARQL Endpoint" style="max-width: 150px; width: 100%;"/> 
 
@@ -300,18 +300,60 @@ Generated direct from Wikibase KG using Python, Notebooks, and Quarto: [tibhanno
 
 ---
 
-## CS Slide one {.smaller}
+## A Citizen Science Proposal {.smaller}
 
+The [LIBER Citizen Science Guide](https://libereurope.eu/working-group/liber-citizen-science-working-group/citizen-science-guide/) series.
 
-## CS Slide two {.smaller}
+:::: {.columns}
+::: {.column width="33%"}
+![](images/Picture1.png){.row-img}
+:::
+::: {.column width="33%"}
+![](images/Picture2.png){.row-img}
+:::
+::: {.column width="33%"}
+![](images/Picture3.png){.row-img}
+:::
+::::
 
+## The Climate Question Bank! An idea? {.smaller}
+
+DEMO PoC on bibliographic [ClimateKG ER model](http://localhost:7789/sparql_queries/question-bank.html).  
+
+- Use SPARQL queries to answer the publics climate questions
+- With Juypter Notebooks Q&A can be backed by data evidence
+- Have Libaries and Wikidata Communities run the activity themselves
+- Activity used to enrich Wikidata metadata
+- Invite IPCC contributors to Q&A sessions
+- Use LLMs via Openrouter allows group model access 
+- LLMs make Notebook, data science, Quarto accessible
+
+## #semantiClimate Citizen Science work {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+[IPCC Glossary](https://vivliostyle.vercel.app/#src=https://raw.githubusercontent.com/semanticClimate/glossary-demo/main/ipccglossary.jsonld)
+
+#semanticClimate Research Demo
+
+by Team #semanticClimate
+
+Version Alpha - 2023 
+
+---
+
+[Many more](https://semanticclimate.github.io/p/en/posts/event_photo/) events, interneships, development, and training
+
+:::
+::: {.column width="40%"}
+![](images/IPCC-Glossary-12-06-2026_09_24_PM.jpg){fig-alt="IPCC Glossary" height="450px"}
+:::
+::::
 
 ## ClimateKG Next Steps ⏭️ {.smaller}
 
-- Launch! 🚀
-- A community resource for data science: ClimateKG Databench — to use and enrich the knowledge graph
-- Citizen science activity: **_#ChapterChampions_** — Chapter annotation, enrichment, and feed the commons
-- Distribute metadata to commons (Wikidata) 
+- Launch! 16 Dec 2026 🚀
+- Make a maximal demo IPCC Chapter
 - Add: Front/Back matter, citations, datasets, and figures
 
 *Thank you! — Dec '26* 
