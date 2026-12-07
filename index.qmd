@@ -318,7 +318,7 @@ The [LIBER Citizen Science Guide](https://libereurope.eu/working-group/liber-cit
 
 ## The Climate Question Bank! An idea? {.smaller}
 
-DEMO PoC on bibliographic [ClimateKG ER model](http://localhost:7789/sparql_queries/question-bank.html).  
+DEMO PoC on bibliographic [ClimateKG ER model](https://tibhannover.github.io/ClimateKG-Data-Bench/sparql_queries/question-bank.html).  
 
 - Use SPARQL queries to answer the publics climate questions
 - With Juypter Notebooks Q&A can be backed by data evidence
