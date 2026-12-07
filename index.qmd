@@ -328,7 +328,7 @@ DEMO PoC on bibliographic [ClimateKG ER model](https://tibhannover.github.io/Cli
 - Use LLMs via Openrouter allows group model access 
 - LLMs make Notebook, data science, Quarto accessible
 
-## #semantiClimate Citizen Science work {.smaller}
+## #semanticClimate Citizen Science work {.smaller}
 
 :::: {.columns}
 ::: {.column width="60%"}
@@ -342,7 +342,7 @@ Version Alpha - 2023
 
 ---
 
-[Many more](https://semanticclimate.github.io/p/en/posts/event_photo/) events, interneships, development, and training
+[Many more](https://semanticclimate.github.io/p/en/posts/event_photo/) events, internships, development, and training
 
 :::
 ::: {.column width="40%"}
