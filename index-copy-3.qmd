@@ -1,0 +1,18 @@
+
+## KG of IPCC's *Sixth Assessment Report* {.smaller}
+::: {style="text-align: center;"}
+<img src="images/reports.jpg" title="IPCC Reports" alt="IPCC Reports" style="max-width: 1000px; width: 100%;"/> 
+::: 
+
+*AR6* quantified: \>10,000 pages | >8 million words | ~56,200 citations | ~66,834 datasets | 1,672 figures | 1,910 acronyms | 1,274 glossary terms | 932 authors | 6 languages+ (partial)
+
+> It is a survival guide for humanity…<br/> - [UN Secretary-General António Guterres](https://media.un.org/avlibrary/en/asset/d302/d3022200#:~:text=In%20a%20video%20message%20to,1.5%2Ddegree%20limit%20is%20achievable) (2023)
+
+::: {.notes}
+- A multilateral panel of 195 nations that reviews the global scientific literature to map out climate scenarios for the next 100 years combining science, policy, and politics.
+- AR6 (Approx. 5-8 year cycle since 1988): 932 authors; 7 Reports; >8 million words; 10,009 pages; 48,400 citations; 66,834 data sets; 2,136 images; 1,910 Acronyms; 920 Glossary items; 5 languages+ (partial). ([10.5281/zenodo.17521936](https://doi.org/10.5281/zenodo.17521936)) 
+:::
+
+## IPCC Report: From Browsable Website to Dynamic Data Resource {.smaller}
+
+<img src="images/dia2-v1-schematic.png" title="Before, Make Knowledge Graph, After" alt="Before, Make Knowledge Graph, After" style="width: 100%; max-width: 100%;"/>
